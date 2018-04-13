@@ -1,0 +1,2 @@
+A1. Competitive Review
+[TerviseTrend.ee online Directory of Healthcare professionals based on patients feedback in Estonia.](https://docs.google.com/presentation/d/1RqtqC7R5DQCC0MvyVD6eO3POhRC9EDpvmoG9lg9g6ZU/edit?usp=sharing)
