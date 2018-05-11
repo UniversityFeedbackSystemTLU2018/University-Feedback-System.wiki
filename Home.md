@@ -39,7 +39,7 @@ Anonymous Users: are users who don’t want their names to be shown in the commu
 
 Mentor: Mentors are Verified Users that can show their availability (Online) to other users for instant chat and help, and can show their unavailability (offline), mentors can get email notification for chat requests if they are not available and also for any questions uploaded to the forum.
 ## Images of the different views/screens from your paper prototype and wireframe and a brief description of them. 
-![University Feedback System Paper Prototype](https://givereview.wordpress.com/a9-creating-paper-prototypes/)
+https://givereview.wordpress.com/a9-creating-paper-prototypes/
 
 
 
