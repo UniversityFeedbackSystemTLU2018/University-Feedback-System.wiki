@@ -22,4 +22,3 @@ The collected input (university profile, student profile, study programs, study 
 	
 Further focus is to improve the search filters, optimization and customization of search filters so users can compare all types of information and get results based on their interest and requirement. Shortly, we are interested that the data in website should be browsed easily and conveniently, the search should be done based on reviews and feedback of students which is currently not done in most of the online platforms, and also we may add extra features to user input like # hashtag to improve the search results. 
 
-![M3. Specifying Common Interaction Sequences with State Transition Diagrams](https://drive.google.com/open?id=1gR1mMt3eWYBVy1t4LwZXDqtw0X-u26wp)
